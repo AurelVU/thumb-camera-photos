@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/photos.py
+!/test_photos.py
+!/requirements.txt
+!/download.command
+!/README.en.md
