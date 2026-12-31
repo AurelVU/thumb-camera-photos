@@ -22,3 +22,12 @@ jobs:
       - run: python download.py --help
       - if: runner.os == 'Windows'
         run: python -c "import libusb_package as u; assert u.get_libusb1_backend() is not None"
+      - if: runner.os != 'macOS'
+        uses: actions/checkout@v4
+        with:
+          repository: hamzzgab/thumb-cam
+          ref: 44dfc97d390cd8bd80b01e1aba2eeb90edf5805d
+          path: thumb-cam
+          persist-credentials: false
+      - if: runner.os != 'macOS'
+        run: python -B -c "import download; reader = download.load_reader(); assert reader.SIZE == 1048576 and reader.usb_link.BACKEND is not None"
