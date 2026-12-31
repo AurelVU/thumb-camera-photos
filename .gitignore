@@ -7,3 +7,8 @@
 !/download.command
 !/README.en.md
 !/camera.jpg
+!/download.py
+!/test_download.py
+!/.github/
+!/.github/workflows/
+!/.github/workflows/tests.yml
