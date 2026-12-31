@@ -4,6 +4,22 @@
 
 Recover original JPEGs locally from a camera memory dump, a pair of backups, or a photo directory. The exporter preserves the JPEG bytes and creates a new output directory for each run. File export was tested on macOS with Python 3.12.
 
+![Yellow G6 Thumb Camera with 1984 printed on the front](camera.jpg)
+
+*AI-edited image based on a photo of our camera.*
+
+## Why photos showed up on the camera but not on the Mac
+
+We took several pictures without a microSD card. We could see them in the camera gallery, but the Mac detected a webcam over USB. After we inserted a card, Finder showed only the card. The earlier shots stayed in internal memory, and the camera menu offered no way to copy them.
+
+We read the internal memory twice in service mode, compared the two copies and followed the gallery index to five 512 × 384 JPEGs. We recovered all five without opening the camera or changing its firmware.
+
+## Will it work with my camera?
+
+**Direct USB backup** requires a Mac, a microSD card and a G6 with board `E08-5295G` and firmware `260713 V1.1`. Check both values under Version in the camera settings. The 1984 label alone cannot identify the hardware. The card lets the G6 enter USB storage mode.
+
+**Already have a memory dump or photo folder?** You can export files without connecting a camera. For other models, preview intact JPEGs in a dump with `python photos.py camera.bin --list` after installation.
+
 ## Install
 
 ```bash
